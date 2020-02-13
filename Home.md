@@ -7,31 +7,31 @@ a more flexible method to populate newly created islands in [uSkyBlock](https://
 
 Therefore I have introduced new settings in config.yml
 under the island: section as follows:
+`
+    # [integer] The x origin for the first placement.
+    orgx: -512
 
-`    # [integer] The x origin for the first placement.`
-    `orgx: 0`
+    # [integer] The z origin for the first placement.
+    orgz: 512
 
-    `# [integer] The z origin for the first placement.`
-    `orgz: 0`
-
-    `# [string] Path for the placement as:`
-    `# N:   Northern hemisphere only`
-    `# NE:  North-Eastern quadrant only`
-    `# !NE: North-Eastern quadrant is forbidden`
-    `# E:   Eastern`
-    `# SE:  South-Eastern`
-    `# !SE: Forbid South-East`
-    `# S:   Southern hemisphere`
-    `# SW:  South-West`
-    `# !SW: Forbid South-West`
-    `# W:   Western`
-    `# NW:  North-West`
-    `# !NW: Forbid North-West`
-    `# UNI: No restrictions (default)`
-    `path: UNI`
-
-The support code to implement these features are included.
-(in Settings and IslandLocatorLogic)
+    # [string] Path for the placement as:
+    # N:   Northern hemisphere only
+    # NE:  North-Eastern quadrant only
+    # !NE: North-Eastern quadrant is forbidden
+    # E:   Eastern
+    # SE:  South-Eastern
+    # !SE: Forbid South-East
+    # S:   Southern hemisphere
+    # SW:  South-West
+    # !SW: Forbid South-West
+    # W:   Western
+    # NW:  North-West
+    # !NW: Forbid North-West
+    # UNI: No restrictions (default)
+    path: SE
+`
+The support code to implement these features are included in the fork.
+(in Settings, IslandLocatorLogic, etc...)
 
 ## Background
 
